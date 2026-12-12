@@ -1,0 +1,3128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharmapuri Dt Exam Forms – Half-Yearly Exam Dec 2026</title>
+  <style>
+    /* =====================================================================
+       BASE RESET & DESIGN TOKENS (100% Self-Contained, Offline-Ready)
+       ===================================================================== */
+    :root {
+      --bg-app: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --border: #cbd5e1;
+      --border-light: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --radius: 12px;
+      --radius-sm: 8px;
+      --shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      --shadow-sheet: 0 10px 28px rgba(15, 23, 42, 0.16);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-app);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* =====================================================================
+       TOP NAVIGATION BAR & MODE SWITCHER
+       ===================================================================== */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #0f172a;
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #2563eb, #0ea5e9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: #94a3b8;
+      margin: 2px 0 0 0;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Mode Switcher (Enter Details vs PDF Preview) */
+    .mode-switch {
+      display: inline-flex;
+      background: #1e293b;
+      padding: 4px;
+      border-radius: 10px;
+      gap: 4px;
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: #cbd5e1;
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .mode-btn.active {
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .btn {
+      border: 1px solid transparent;
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-success {
+      background: #059669;
+      color: #ffffff;
+    }
+
+    .btn-success:hover {
+      background: #047857;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text-main);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-subtle);
+    }
+
+    .btn-ghost-dark {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8fafc;
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-ghost-dark:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-danger {
+      background: var(--danger);
+      color: #ffffff;
+    }
+
+    .btn-danger:hover {
+      background: #b91c1c;
+    }
+
+    .save-pill {
+      font-size: 11px;
+      color: #86efac;
+      background: rgba(22, 163, 74, 0.18);
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* Form Type Tabs Bar */
+    .form-tabs-bar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .form-tabs-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tabs-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: #94a3b8;
+      color: var(--text-main);
+    }
+
+    .tab-btn.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px var(--primary);
+    }
+
+    .page-count-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #99f6e4;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    /* =====================================================================
+       DATA ENTRY VIEW (CLEAN, MOBILE-FRIENDLY CARDS)
+       ===================================================================== */
+    .main-container {
+      max-width: 1120px;
+      margin: 20px auto 48px;
+      padding: 0 16px;
+    }
+
+    .entry-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .card-header {
+      padding: 14px 18px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-badge {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .card-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin: 2px 0 0 0;
+    }
+
+    .card-body {
+      padding: 18px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .field input[type="text"],
+    .field input[type="number"],
+    .field input[type="date"],
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--text-main);
+      background: #ffffff;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    .field-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* 6 Subjects Table */
+    .subjects-wrap {
+      margin-top: 18px;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+
+    .subjects-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 460px;
+    }
+
+    .subjects-table th {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .subjects-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-light);
+      vertical-align: middle;
+    }
+
+    .subjects-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .subject-num-cell {
+      width: 52px;
+      text-align: center;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .subject-input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--text-main);
+      background: #ffffff;
+    }
+
+    .subject-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    /* Summary Strip */
+    .summary-strip {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-size: 13px;
+    }
+
+    .summary-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .summary-val {
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .summary-warn {
+      color: var(--danger);
+      font-weight: 600;
+    }
+
+    /* Separate TM / EM Roll Number Cards */
+    .medium-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .medium-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      background: var(--bg-subtle);
+    }
+
+    .medium-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .medium-badge {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+    }
+
+    .medium-badge-tm {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+
+    .medium-badge-em {
+      background: #ccfbf1;
+      color: #0f766e;
+    }
+
+    .medium-card-status {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Checkboxes & Radio Options */
+    .toggle-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .check-label input[type="checkbox"],
+    .check-label input[type="radio"] {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .order-box {
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .order-box-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    /* Marks Entry Grid in Step 3 */
+    .marks-entry-table-wrap {
+      max-height: 360px;
+      overflow-y: auto;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    .marks-entry-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .marks-entry-table th {
+      position: sticky;
+      top: 0;
+      background: var(--bg-subtle);
+      padding: 9px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      z-index: 2;
+    }
+
+    .marks-entry-table td {
+      padding: 6px 10px;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 13px;
+    }
+
+    .marks-entry-input {
+      width: 110px;
+      padding: 6px 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+    }
+
+    .part-marks-input {
+      width: 68px;
+      padding: 6px 7px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+      text-align: center;
+      font-family: inherit;
+      color: var(--text-main);
+      background: #ffffff;
+    }
+
+    .part-marks-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    .part-marks-input.total-input {
+      font-weight: 700;
+      background: var(--primary-soft);
+      border-color: #93c5fd;
+    }
+
+    .entry-footer-cta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    /* =====================================================================
+       PDF PREVIEW TOOLBAR & A4 SHEETS CONTAINER
+       ===================================================================== */
+    .preview-toolbar {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .preview-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .preview-controls select {
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-size: 13px;
+      font-family: inherit;
+      background: #ffffff;
+    }
+
+    .preview-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+      overflow-x: auto;
+      padding-bottom: 24px;
+    }
+
+    /* =====================================================================
+       OFFICIAL A4 PRINTABLE SHEETS (EXACT BOARD FORMATTING)
+       ===================================================================== */
+    .a4-sheet {
+      width: 210mm;
+      min-height: 297mm;
+      background: #ffffff;
+      color: #000000;
+      padding: 14mm 15mm;
+      box-shadow: var(--shadow-sheet);
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 13px;
+      line-height: 1.35;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    /* 1-INCH LEFT INDENT FOR BINDING / STITCHING ON TOP SHEET */
+    .a4-sheet.topsheet-page {
+      padding-left: 1in;   /* Exact 1" (25.4mm) left indent for binding/stitching */
+      padding-right: 14mm;
+      padding-top: 14mm;
+      padding-bottom: 14mm;
+    }
+
+    /* Subtle visual binding margin guide on screen only (hidden on print/PDF) */
+    .binding-guide {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 1in;
+      border-right: 1.5px dashed #94a3b8;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(148, 163, 184, 0.06),
+        rgba(148, 163, 184, 0.06) 6px,
+        transparent 6px,
+        transparent 12px
+      );
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .binding-guide-label {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #64748b;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .doc-header {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .doc-subtitle {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    .doc-title {
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: underline;
+      letter-spacing: 1px;
+      margin-top: 6px;
+      text-transform: uppercase;
+    }
+
+    .exam-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1.5px solid #000000;
+      table-layout: fixed;
+    }
+
+    .exam-table th,
+    .exam-table td {
+      border: 1px solid #000000;
+      padding: 6px 8px;
+      vertical-align: middle;
+      word-wrap: break-word;
+    }
+
+    .exam-table th {
+      font-weight: 700;
+      text-align: center;
+      background: #f8f8f8;
+    }
+
+    .label-cell {
+      font-weight: 700;
+      background: #fafafa;
+    }
+
+    .font-bold {
+      font-weight: 700;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .text-right {
+      text-align: right;
+    }
+
+    /* Checkboxes rendered cleanly in PDF */
+    .pdf-check-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .pdf-check-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+    }
+
+    .pdf-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      border: 1.5px solid #000000;
+      font-size: 11px;
+      line-height: 1;
+    }
+
+    /* Top Sheet Specific Spacing (Two Equal Halves: 75% Content + 25% Blank Space for Sign & Seal) */
+    .topsheet-outer {
+      border: 1.5px solid #000000;
+      padding: 12px 16px 14px;
+      height: 268mm;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+    }
+
+    .topsheet-half {
+      flex: 0 0 50%;
+      height: 50%;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+    }
+
+    .topsheet-half-content {
+      flex: 0 0 75%;
+      height: 75%;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+    }
+
+    .topsheet-table {
+      flex: 1 1 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .topsheet-table th,
+    .topsheet-table td {
+      padding: 6px 10px;
+      font-size: 14px;
+    }
+
+    .topsheet-sign-area {
+      flex: 0 0 25%;
+      height: 25%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 0 8px 10px 0;
+      box-sizing: border-box;
+    }
+
+    .eval-heading {
+      text-align: center;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: underline;
+      margin: 4px 0 8px;
+    }
+
+    /* Bundle Slip Specific Spacing (Each Slip Fills Exact Half A4 Page) */
+    .bundle-page-inner {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 268mm;
+    }
+
+    .bundle-box {
+      flex: 1 1 0;
+      display: flex;
+      flex-direction: column;
+      border: 1.5px solid #000000;
+      padding: 14px 18px 16px;
+    }
+
+    .bundle-table {
+      flex: 1 1 auto;
+      height: 100%;
+    }
+
+    .bundle-table td {
+      padding: 10px 12px;
+      font-size: 14.5px;
+      line-height: 1.4;
+    }
+
+    .bundle-table tr:nth-child(1),
+    .bundle-table tr:nth-child(2),
+    .bundle-table tr:nth-child(3) {
+      height: 23%;
+    }
+
+    .bundle-table tr:nth-child(4) {
+      height: 31%;
+    }
+
+    .cut-line {
+      flex: 0 0 auto;
+      border-top: 1.5px dashed #333333;
+      position: relative;
+      margin: 10mm 0;
+      text-align: center;
+    }
+
+    .cut-line span {
+      position: relative;
+      top: -9px;
+      background: #ffffff;
+      padding: 0 10px;
+      font-size: 11px;
+      font-family: Arial, sans-serif;
+      color: #444444;
+    }
+
+    /* Mark List Specific Compactness */
+    .marklist-table th,
+    .marklist-table td {
+      padding: 3.8px 6px;
+      font-size: 12px;
+    }
+
+    .marklist-p2-table th,
+    .marklist-p2-table td {
+      padding: 3.3px 6px;
+      font-size: 11.8px;
+    }
+
+    .marklist-ae-sign {
+      margin-top: 22px;
+      text-align: right;
+      font-weight: 700;
+      font-size: 13px;
+      padding-right: 12px;
+    }
+
+    /* =====================================================================
+       MODAL & TOAST (NO alert() OR confirm())
+       ===================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: 14px;
+      max-width: 420px;
+      width: 100%;
+      padding: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-title {
+      font-size: 17px;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+    }
+
+    .modal-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0 0 18px 0;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .help-modal-box {
+      max-width: 640px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .help-modal-header {
+      padding: 16px 20px;
+      background: #0f172a;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .help-modal-header h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .help-close-btn {
+      background: rgba(255, 255, 255, 0.14);
+      border: none;
+      color: #ffffff;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .help-close-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .help-modal-body {
+      padding: 18px 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .help-step {
+      display: flex;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      background: var(--bg-subtle);
+    }
+
+    .help-step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .help-step-content h4 {
+      margin: 0 0 4px 0;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .help-step-content p,
+    .help-step-content ul {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .help-step-content ul {
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+
+    .help-tip-box {
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid #99f6e4;
+      font-size: 13px;
+      color: #115e59;
+      line-height: 1.5;
+    }
+
+    .help-modal-footer {
+      padding: 12px 20px;
+      border-top: 1px solid var(--border-light);
+      background: #ffffff;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 120;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* =====================================================================
+       RESPONSIVE MOBILE ADJUSTMENTS
+       ===================================================================== */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .header-actions {
+        justify-content: space-between;
+      }
+
+      .preview-stage {
+        align-items: flex-start;
+      }
+    }
+
+    /* =====================================================================
+       PRINT / SAVE AS PDF RULES (CRISP A4 OUTPUT)
+       ===================================================================== */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      html, body {
+        background: #ffffff !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      .no-print,
+      .app-header,
+      .form-tabs-bar,
+      .entry-view,
+      .preview-toolbar,
+      .modal-backdrop,
+      .toast,
+      .binding-guide {
+        display: none !important;
+      }
+
+      .main-container,
+      .preview-view,
+      .preview-stage {
+        display: block !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+      }
+
+      .a4-sheet {
+        width: 210mm !important;
+        min-height: 297mm !important;
+        height: 297mm !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .a4-sheet.topsheet-page {
+        padding-left: 1in !important;
+        padding-right: 14mm !important;
+        padding-top: 14mm !important;
+        padding-bottom: 14mm !important;
+      }
+
+      .page-break-after {
+        page-break-after: always !important;
+        break-after: page !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ===================================================================
+       TOP HEADER BAR
+       =================================================================== -->
+  <header class="app-header no-print">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-badge">DP</div>
+        <div>
+          <h1 class="brand-title">Dharmapuri Dt – Exam Forms Generator</h1>
+          <p id="headerBrandSub" class="brand-sub">HSC / SSLC Common Examination Board &bull; Half Yearly Examination (December 2026)</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <span id="saveStatus" class="save-pill">Auto-saved</span>
+
+        <div class="mode-switch" role="tablist" aria-label="Workspace View">
+          <button type="button" id="btnViewEntry" class="mode-btn active">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            Enter Details
+          </button>
+          <button type="button" id="btnViewPreview" class="mode-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            PDF Preview
+          </button>
+        </div>
+
+        <button type="button" id="btnPrintTop" class="btn btn-success">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print / Save PDF
+        </button>
+
+        <button type="button" id="btnHelpModal" class="btn btn-ghost-dark" title="How to use this app">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          How to Use
+        </button>
+
+        <button type="button" id="btnResetModal" class="btn btn-ghost-dark" title="Reset all entered data">
+          Reset
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================
+       FORM TYPE TABS (1. Top Sheet, 2. Bundle Slip, 3. Mark List)
+       =================================================================== -->
+  <nav class="form-tabs-bar no-print" aria-label="Form Types">
+    <div class="form-tabs-inner">
+      <div class="tabs-group">
+        <button type="button" class="tab-btn active" data-form="topsheet">1. Top Sheet (1" Binding)</button>
+        <button type="button" class="tab-btn" data-form="bundleslip">2. Bundle Slip (2 / Page)</button>
+        <button type="button" class="tab-btn" data-form="marklist">3. Mark List</button>
+      </div>
+      <div id="livePageCountBadge" class="page-count-badge">Ready to generate</div>
+    </div>
+  </nav>
+
+  <!-- ===================================================================
+       MAIN WORKSPACE
+       =================================================================== -->
+  <main class="main-container">
+
+    <!-- -----------------------------------------------------------------
+         VIEW 1: DATA ENTRY WORKSPACE
+         ----------------------------------------------------------------- -->
+    <section id="entryView" class="entry-view">
+      <div class="entry-grid">
+
+        <!-- STEP 1: UNIQUE SCHOOL & 6 SUBJECTS DETAILS -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title-wrap">
+              <span class="step-badge">1</span>
+              <div>
+                <h2 class="card-title">Common Exam Details &amp; 6 Subjects (Enter Once)</h2>
+                <p class="card-sub">Used automatically across Top Sheet, Bundle Slip, and Mark List</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="form-grid">
+              <div class="field">
+                <label for="in-examTitle">Examination Title</label>
+                <select id="in-examTitle">
+                  <option value="QUARTERLY EXAMINATION">Quarterly Exam</option>
+                  <option value="HALF YEARLY EXAMINATION" selected>Half Yearly Exam</option>
+                  <option value="FIRST REVISION EXAMINATION">First Revision Exam</option>
+                  <option value="SECOND REVISION EXAMINATION">Second Revision Exam</option>
+                  <option value="THIRD REVISION EXAMINATION">Third Revision Exam</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="in-examMonth">Exam Month &amp; Year (For Title)</label>
+                <div style="display: flex; gap: 8px;">
+                  <select id="in-examMonth" aria-label="Exam Month" style="flex: 1.3;">
+                    <option value="JANUARY">January</option>
+                    <option value="FEBRUARY">February</option>
+                    <option value="MARCH">March</option>
+                    <option value="APRIL">April</option>
+                    <option value="MAY">May</option>
+                    <option value="JUNE">June</option>
+                    <option value="JULY">July</option>
+                    <option value="AUGUST">August</option>
+                    <option value="SEPTEMBER">September</option>
+                    <option value="OCTOBER">October</option>
+                    <option value="NOVEMBER">November</option>
+                    <option value="DECEMBER" selected>December</option>
+                  </select>
+                  <input type="number" id="in-examYear" aria-label="Exam Year" min="2020" max="2099" placeholder="2026" style="flex: 0.85;" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="in-schoolCode">School Code / Number</label>
+                <input type="text" id="in-schoolCode" placeholder="e.g. 24015" />
+              </div>
+              <div class="field">
+                <label for="in-className">Class</label>
+                <input type="text" id="in-className" placeholder="e.g. X / XII" />
+              </div>
+              <div class="field">
+                <label for="in-section">Section</label>
+                <input type="text" id="in-section" placeholder="e.g. A" />
+              </div>
+            </div>
+
+            <div class="subjects-wrap">
+              <table class="subjects-table">
+                <thead>
+                  <tr>
+                    <th style="width: 52px; text-align: center;">#</th>
+                    <th>Subject Name</th>
+                    <th style="width: 210px;">Date of Examination</th>
+                  </tr>
+                </thead>
+                <tbody id="subjectsTableBody">
+                  <tr>
+                    <td class="subject-num-cell">1</td>
+                    <td><input type="text" class="subject-input" id="in-subj-name-0" data-subj-idx="0" data-subj-field="name" placeholder="Subject 1 (e.g. Tamil)" /></td>
+                    <td><input type="date" class="subject-input" id="in-subj-date-0" data-subj-idx="0" data-subj-field="date" /></td>
+                  </tr>
+                  <tr>
+                    <td class="subject-num-cell">2</td>
+                    <td><input type="text" class="subject-input" id="in-subj-name-1" data-subj-idx="1" data-subj-field="name" placeholder="Subject 2 (e.g. English)" /></td>
+                    <td><input type="date" class="subject-input" id="in-subj-date-1" data-subj-idx="1" data-subj-field="date" /></td>
+                  </tr>
+                  <tr>
+                    <td class="subject-num-cell">3</td>
+                    <td><input type="text" class="subject-input" id="in-subj-name-2" data-subj-idx="2" data-subj-field="name" placeholder="Subject 3 (e.g. Mathematics)" /></td>
+                    <td><input type="date" class="subject-input" id="in-subj-date-2" data-subj-idx="2" data-subj-field="date" /></td>
+                  </tr>
+                  <tr>
+                    <td class="subject-num-cell">4</td>
+                    <td><input type="text" class="subject-input" id="in-subj-name-3" data-subj-idx="3" data-subj-field="name" placeholder="Subject 4 (e.g. Science / Physics)" /></td>
+                    <td><input type="date" class="subject-input" id="in-subj-date-3" data-subj-idx="3" data-subj-field="date" /></td>
+                  </tr>
+                  <tr>
+                    <td class="subject-num-cell">5</td>
+                    <td><input type="text" class="subject-input" id="in-subj-name-4" data-subj-idx="4" data-subj-field="name" placeholder="Subject 5 (e.g. Social / Chemistry)" /></td>
+                    <td><input type="date" class="subject-input" id="in-subj-date-4" data-subj-idx="4" data-subj-field="date" /></td>
+                  </tr>
+                  <tr>
+                    <td class="subject-num-cell">6</td>
+                    <td><input type="text" class="subject-input" id="in-subj-name-5" data-subj-idx="5" data-subj-field="name" placeholder="Subject 6 (e.g. Biology / CS)" /></td>
+                    <td><input type="date" class="subject-input" id="in-subj-date-5" data-subj-idx="5" data-subj-field="date" /></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="field-hint" style="margin: 8px 0 0 0;">Tip: Leave Subject 6 (or any unused subject) blank &mdash; <strong>no Top Sheet, Bundle Slip, or Mark List</strong> will be generated for unentered subjects. Calendar dates are formatted as <strong>DD/MM/YYYY</strong> on PDFs.</p>
+          </div>
+        </div>
+
+        <!-- STEP 2: ROLL NUMBER RANGE (FROM - TO) & ABSENTEES -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title-wrap">
+              <span class="step-badge">2</span>
+              <div>
+                <h2 class="card-title">Register / Roll Numbers (TM &amp; EM Separately)</h2>
+                <p class="card-sub">Enter From – To roll numbers for Tamil Medium and/or English Medium to generate all forms in a single slot</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="medium-cards-grid">
+              <!-- TAMIL MEDIUM (TM) -->
+              <div class="medium-card">
+                <div class="medium-card-header">
+                  <span class="medium-badge medium-badge-tm">TAMIL MEDIUM (TM)</span>
+                  <span id="tmStatusText" class="medium-card-status">Not entered (skipped)</span>
+                </div>
+                <div class="form-grid" style="grid-template-columns: 1fr 1fr; gap: 10px;">
+                  <div class="field">
+                    <label for="in-tmRollFrom">TM Roll No. From</label>
+                    <input type="text" id="in-tmRollFrom" placeholder="e.g. 2601001" />
+                  </div>
+                  <div class="field">
+                    <label for="in-tmRollTo">TM Roll No. To</label>
+                    <input type="text" id="in-tmRollTo" placeholder="e.g. 2601030" />
+                  </div>
+                  <div class="field" style="grid-column: 1 / -1;">
+                    <label for="in-tmAbsentees">TM Absentees (Optional)</label>
+                    <input type="text" id="in-tmAbsentees" placeholder="e.g. 2601005, 2601018" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- ENGLISH MEDIUM (EM) -->
+              <div class="medium-card">
+                <div class="medium-card-header">
+                  <span class="medium-badge medium-badge-em">ENGLISH MEDIUM (EM)</span>
+                  <span id="emStatusText" class="medium-card-status">Not entered (skipped)</span>
+                </div>
+                <div class="form-grid" style="grid-template-columns: 1fr 1fr; gap: 10px;">
+                  <div class="field">
+                    <label for="in-emRollFrom">EM Roll No. From</label>
+                    <input type="text" id="in-emRollFrom" placeholder="e.g. 2602001" />
+                  </div>
+                  <div class="field">
+                    <label for="in-emRollTo">EM Roll No. To</label>
+                    <input type="text" id="in-emRollTo" placeholder="e.g. 2602025" />
+                  </div>
+                  <div class="field" style="grid-column: 1 / -1;">
+                    <label for="in-emAbsentees">EM Absentees (Optional)</label>
+                    <input type="text" id="in-emAbsentees" placeholder="e.g. 2602010" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="field-hint" style="margin: 10px 0 0 0;">Leave a medium blank if not applicable &mdash; forms will be generated only for entered medium(s). If neither TM nor EM roll numbers are entered, no forms will be generated.</p>
+
+            <div id="rollSummaryStrip" class="summary-strip">
+              <span class="summary-item">Active Subjects: <span id="sumSubjects" class="summary-val">0</span></span>
+              <span class="summary-item">Active Mediums: <span id="sumMediums" class="summary-val">None</span></span>
+              <span class="summary-item">TM Rolls: <span id="sumTmRolls" class="summary-val">0</span></span>
+              <span class="summary-item">EM Rolls: <span id="sumEmRolls" class="summary-val">0</span></span>
+              <span id="rollRangeWarning" class="summary-warn hidden"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: FORM-SPECIFIC OPTIONS (CHANGES BY SELECTED TAB) -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title-wrap">
+              <span class="step-badge">3</span>
+              <div>
+                <h2 id="step3Title" class="card-title">Top Sheet Options</h2>
+                <p id="step3Sub" class="card-sub">Includes 1-inch left margin for binding/stitching</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+
+            <!-- 3A. TOP SHEET OPTIONS -->
+            <div id="opts-topsheet">
+              <div class="order-box">
+                <div class="order-box-title">Batch Generation Order</div>
+                <div class="toggle-row" style="margin-top: 0;">
+                  <label class="check-label">
+                    <input type="radio" name="batchOrder" id="optOrderSubject" value="subject" checked />
+                    Subject-wise (Subject 1 all Rolls &rarr; Subject 2 all Rolls...)
+                  </label>
+                  <label class="check-label">
+                    <input type="radio" name="batchOrder" id="optOrderRoll" value="roll" />
+                    Roll Number-wise (Roll 1 all Subjects &rarr; Roll 2 all Subjects...)
+                  </label>
+                </div>
+              </div>
+
+              <div class="toggle-row" style="margin-bottom: 14px;">
+                <label class="check-label">
+                  <input type="checkbox" id="in-tsSkipAbsentees" />
+                  Skip Absentee Roll Numbers when generating Top Sheets
+                </label>
+              </div>
+
+              <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;">
+                <p class="field-hint" style="margin: 0;">
+                  <strong>Part-wise Maximum Marks &amp; Total Marks (Per Subject):</strong> Enter Part A–E max marks (Total auto-calculates) or enter Total directly for each subject. Leave blank to fill by hand.
+                </p>
+                <button type="button" id="btnCopyRow1Marks" class="btn btn-outline" style="padding: 6px 10px; font-size: 12px;">
+                  Copy Subject 1 Marks to All
+                </button>
+              </div>
+
+              <div class="subjects-wrap" style="margin-top: 0;">
+                <table class="subjects-table" style="min-width: 640px;">
+                  <thead>
+                    <tr>
+                      <th style="width: 44px; text-align: center;">#</th>
+                      <th>Subject</th>
+                      <th style="width: 80px; text-align: center;">Part - A</th>
+                      <th style="width: 80px; text-align: center;">Part - B</th>
+                      <th style="width: 80px; text-align: center;">Part - C</th>
+                      <th style="width: 80px; text-align: center;">Part - D</th>
+                      <th style="width: 80px; text-align: center;">Part - E</th>
+                      <th style="width: 86px; text-align: center;">Total</th>
+                    </tr>
+                  </thead>
+                  <tbody id="subjectPartMarksTbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 3B. BUNDLE SLIP OPTIONS -->
+            <div id="opts-bundleslip" class="hidden">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="in-bsBundleNo">No. of Bundle (Slip 1)</label>
+                  <input type="text" id="in-bsBundleNo" placeholder="e.g. 1" />
+                </div>
+                <div class="field">
+                  <label for="in-bsScriptsOverride">No. of Scripts Override (Optional)</label>
+                  <input type="text" id="in-bsScriptsOverride" placeholder="Auto from Roll Range" />
+                </div>
+                <div class="field">
+                  <label for="in-bsAbsenteesOverride">No. of Absentees Override (Optional)</label>
+                  <input type="text" id="in-bsAbsenteesOverride" placeholder="Auto from Absentees" />
+                </div>
+              </div>
+
+              <div class="toggle-row">
+                <label class="check-label">
+                  <input type="checkbox" id="in-bsDuplicate" checked />
+                  Duplicate Slip 1 to Slip 2 (2 identical slips per A4 page)
+                </label>
+              </div>
+
+              <div id="slip2FieldsWrap" style="display: none; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--border);">
+                <p class="field-hint" style="margin: 0 0 10px 0;"><strong>Slip 2 Custom Details:</strong></p>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="in-bs2BundleNo">Slip 2 – No. of Bundle</label>
+                    <input type="text" id="in-bs2BundleNo" placeholder="e.g. 2" />
+                  </div>
+                  <div class="field">
+                    <label for="in-bs2Scripts">Slip 2 – No. of Scripts</label>
+                    <input type="text" id="in-bs2Scripts" placeholder="e.g. 30" />
+                  </div>
+                  <div class="field">
+                    <label for="in-bs2Absentees">Slip 2 – No. of Absentees</label>
+                    <input type="text" id="in-bs2Absentees" placeholder="e.g. 1" />
+                  </div>
+                  <div class="field">
+                    <label for="in-bs2ClassSection">Slip 2 – Class / Section</label>
+                    <input type="text" id="in-bs2ClassSection" placeholder="Leave blank for common" />
+                  </div>
+                  <div class="field" style="grid-column: 1 / -1;">
+                    <label for="in-bs2AbsentRegNos">Slip 2 – Absentees Reg. Numbers</label>
+                    <input type="text" id="in-bs2AbsentRegNos" placeholder="e.g. 2601045" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3C. MARK LIST OPTIONS -->
+            <div id="opts-marklist" class="hidden">
+              <div class="form-grid" style="align-items: end;">
+                <div class="field">
+                  <label for="in-mlMediumSelect">Medium</label>
+                  <select id="in-mlMediumSelect"></select>
+                </div>
+                <div class="field">
+                  <label for="in-mlSubjectSelect">Enter Marks for Subject (Optional)</label>
+                  <select id="in-mlSubjectSelect"></select>
+                </div>
+                <div class="field">
+                  <span class="field-hint">Leave marks blank to print an empty Mark List with pre-filled Register Numbers (and <strong>AB</strong> for absentees).</span>
+                </div>
+              </div>
+
+              <div class="marks-entry-table-wrap">
+                <table class="marks-entry-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 60px;">Sl. No.</th>
+                      <th>Register Number</th>
+                      <th style="width: 150px;">Marks (or AB)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="marksEntryTbody">
+                    <tr><td colspan="3" style="color: #64748b; text-align: center; padding: 16px;">Enter a Roll Number range in Step 2 to enter marks here.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- BOTTOM ACTION BAR -->
+        <div class="entry-footer-cta">
+          <button type="button" id="btnGoPreview" class="btn btn-primary" style="padding: 12px 20px; font-size: 14px;">
+            Generate &amp; Preview PDF &rarr;
+          </button>
+          <button type="button" id="btnPrintBottom" class="btn btn-success" style="padding: 12px 20px; font-size: 14px;">
+            Print / Save as PDF
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------
+         VIEW 2: PDF / PRINT PREVIEW WORKSPACE
+         ----------------------------------------------------------------- -->
+    <section id="previewView" class="preview-view hidden">
+      <div class="preview-toolbar no-print">
+        <div class="preview-controls">
+          <button type="button" id="btnBackToEntry" class="btn btn-outline">&larr; Edit Details</button>
+
+          <label style="font-size: 13px; font-weight: 600; color: var(--text-muted);">
+            Medium:
+            <select id="previewMediumFilter"></select>
+          </label>
+
+          <label style="font-size: 13px; font-weight: 600; color: var(--text-muted);">
+            Subject Filter:
+            <select id="previewSubjectFilter"></select>
+          </label>
+
+          <label id="previewOrderWrap" style="font-size: 13px; font-weight: 600; color: var(--text-muted);">
+            Order:
+            <select id="previewOrderSelect">
+              <option value="subject">Subject-wise</option>
+              <option value="roll">Roll Number-wise</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="preview-controls">
+          <span id="previewMetaText" style="font-size: 13px; font-weight: 600; color: var(--text-muted);"></span>
+          <button type="button" id="btnPrintPreview" class="btn btn-success">Print / Save PDF</button>
+        </div>
+      </div>
+
+      <!-- Rendered A4 Sheets Appear Here -->
+      <div id="previewStage" class="preview-stage"></div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================
+       RESET CONFIRMATION MODAL (No confirm())
+       =================================================================== -->
+  <div id="resetModal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+    <div class="modal-box">
+      <h3 id="resetModalTitle" class="modal-title">Reset All Form Data?</h3>
+      <p class="modal-text">This will clear all entered school details, subjects, roll numbers, and marks from this browser.</p>
+      <div class="modal-actions">
+        <button type="button" id="btnCancelReset" class="btn btn-outline">Cancel</button>
+        <button type="button" id="btnConfirmReset" class="btn btn-danger">Yes, Reset All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       HOW TO USE INSTRUCTIONS MODAL
+       =================================================================== -->
+  <div id="helpModal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="helpModalTitle">
+    <div class="modal-box help-modal-box">
+      <div class="help-modal-header">
+        <h3 id="helpModalTitle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          How to Use – Exam Forms Generator
+        </h3>
+        <button type="button" id="btnCloseHelp" class="help-close-btn" aria-label="Close instructions">&times;</button>
+      </div>
+
+      <div class="help-modal-body">
+        <div class="help-step">
+          <span class="help-step-num">1</span>
+          <div class="help-step-content">
+            <h4>Enter Common Exam Details &amp; Subjects (Once)</h4>
+            <p>Select the <strong>Examination Title</strong> (Quarterly, Half Yearly, or Revision Exams) and pick the <strong>Month &amp; Year</strong> for the PDF heading. Enter your <strong>School Code, Class, Section</strong>, and up to <strong>6 Subjects</strong> with calendar dates (auto-formatted as <em>DD/MM/YYYY</em>). Any blank subject row (such as Subject 6) is automatically skipped.</p>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <span class="help-step-num">2</span>
+          <div class="help-step-content">
+            <h4>Enter Roll Numbers for TM &amp; EM Separately</h4>
+            <p>Type the <strong>From – To</strong> Register Numbers and optional <strong>Absentees</strong> (comma-separated) for <strong>Tamil Medium (TM)</strong> and/or <strong>English Medium (EM)</strong>. You can generate both mediums together in a single slot. If a medium is left blank, it is skipped automatically.</p>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <span class="help-step-num">3</span>
+          <div class="help-step-content">
+            <h4>Choose Your Form Tab &amp; Customize Options</h4>
+            <ul>
+              <li><strong>1. Top Sheet:</strong> Choose <em>Subject-wise</em> or <em>Roll Number-wise</em> order, optionally skip absentees, and enter <strong>Part A–E &amp; Total</strong> max marks per subject. Includes a <strong>1&Prime; left binding margin</strong> and space for Hall Invigilator &amp; A.E. sign/seal.</li>
+              <li><strong>2. Bundle Slip:</strong> Fits <strong>2 slips per A4 page</strong> (half-page each) with auto-calculated Scripts &amp; Absentees. Uncheck <em>Duplicate Slip 1 to Slip 2</em> if you need two different slips on one page.</li>
+              <li><strong>3. Mark List:</strong> Generates rows and A4 pages strictly for entered roll numbers. Optionally type marks per Medium &amp; Subject before printing.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <span class="help-step-num">4</span>
+          <div class="help-step-content">
+            <h4>Preview, Filter &amp; Print / Save as PDF</h4>
+            <p>Click <strong>PDF Preview</strong> to inspect every A4 page. You can filter by <strong>Medium</strong> or a single <strong>Subject</strong>, then click <strong>Print / Save PDF</strong>. All entered details are <strong>auto-saved</strong> in your browser; use <strong>Reset</strong> when starting a new class.</p>
+          </div>
+        </div>
+
+        <div class="help-tip-box">
+          <strong>Best Print / Save as PDF Settings (Chrome / Edge / Mobile):</strong><br />
+          Destination: <strong>Save as PDF</strong> (or your printer) &bull; Paper size: <strong>A4</strong> &bull; Margins: <strong>None / Default</strong> &bull; Scale: <strong>100%</strong> &bull; Turn <strong>OFF</strong> "Headers and footers" for clean official sheets.
+        </div>
+      </div>
+
+      <div class="help-modal-footer">
+        <button type="button" id="btnCloseHelpFooter" class="btn btn-primary">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+
+  <!-- ===================================================================
+       APPLICATION JAVASCRIPT (100% SELF-CONTAINED VANILLA JS)
+       =================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      var STORAGE_KEY = 'dharmapuri_exam_forms_2026_v4';
+      var SUBJECT_SLOTS = 6;
+      var MAX_ROLL_BATCH = 200;
+
+      // Default Application State
+      function createDefaultState() {
+        var subjects = [];
+        for (var i = 0; i < SUBJECT_SLOTS; i++) {
+          subjects.push({
+            name: '',
+            date: '',
+            maxA: '',
+            maxB: '',
+            maxC: '',
+            maxD: '',
+            maxE: '',
+            totalMax: ''
+          });
+        }
+        return {
+          activeForm: 'topsheet',       // 'topsheet' | 'bundleslip' | 'marklist'
+          activeView: 'entry',          // 'entry' | 'preview'
+          previewMediumFilter: 'all',   // 'all' | 'TM' | 'EM'
+          previewSubjectFilter: 'all',  // 'all' | '0'..'5'
+          markEntryMedium: 'TM',        // 'TM' | 'EM'
+          markEntrySubjectIdx: 0,
+          common: {
+            examTitle: 'HALF YEARLY EXAMINATION',
+            examMonth: 'DECEMBER',
+            examYear: '2026',
+            schoolCode: '',
+            className: '',
+            section: ''
+          },
+          subjects: subjects,
+          rolls: {
+            tm: { from: '', to: '', absentees: '' },
+            em: { from: '', to: '', absentees: '' }
+          },
+          topsheet: {
+            order: 'subject',           // 'subject' | 'roll'
+            skipAbsentees: false
+          },
+          bundleslip: {
+            bundleNo: '1',
+            scriptsOverride: '',
+            absenteesOverride: '',
+            duplicate: true,
+            slip2BundleNo: '2',
+            slip2Scripts: '',
+            slip2Absentees: '',
+            slip2ClassSection: '',
+            slip2AbsentRegNos: ''
+          },
+          marksBySubject: {}            // { ["TM_0"]: { [regNo]: "85" } }
+        };
+      }
+
+      var state = createDefaultState();
+      var saveTimer = null;
+      var toastTimer = null;
+
+      // -----------------------------------------------------------------
+      // UTILITY HELPERS
+      // -----------------------------------------------------------------
+      function escapeHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // Convert stored date (YYYY-MM-DD or DD/MM/YYYY) into input[type="date"] YYYY-MM-DD value
+      function toInputDateValue(str) {
+        var val = (str || '').trim();
+        if (!val) return '';
+        if (/^\d{4}-\d{2}-\d{2}$/.test(val)) return val;
+        var m = val.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
+        if (m) {
+          var dd = m[1].length === 1 ? '0' + m[1] : m[1];
+          var mm = m[2].length === 1 ? '0' + m[2] : m[2];
+          return m[3] + '-' + mm + '-' + dd;
+        }
+        return '';
+      }
+
+      // Format YYYY-MM-DD date from calendar picker into DD/MM/YYYY for PDF display
+      function formatExamDate(str) {
+        var val = (str || '').trim();
+        if (!val) return '';
+        var m = val.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+        if (m) {
+          return m[3] + '/' + m[2] + '/' + m[1];
+        }
+        return val;
+      }
+
+      // Build the dynamic Examination Title + Month & Year string for PDF headers
+      function getExamTitleLine(useDashSeparator) {
+        var title = (state.common.examTitle || 'HALF YEARLY EXAMINATION').trim().toUpperCase();
+        var month = (state.common.examMonth || '').trim().toUpperCase();
+        var year = (state.common.examYear || '').trim();
+        var monthYear = '';
+        if (month && year) {
+          monthYear = useDashSeparator ? (month + ' ' + year) : (month + ' - ' + year);
+        } else {
+          monthYear = month || year;
+        }
+        if (!monthYear) return title;
+        return useDashSeparator ? (title + ' – ' + monthYear) : (title + ' ' + monthYear);
+      }
+
+      function updateHeaderSubtitle() {
+        var subEl = document.getElementById('headerBrandSub');
+        if (!subEl) return;
+        var titleText = getExamTitleLine(false);
+        subEl.textContent = 'HSC / SSLC Common Examination Board • ' + titleText;
+      }
+
+      function showToast(msg) {
+        var el = document.getElementById('toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.classList.remove('show');
+        }, 2600);
+      }
+
+      // Parse From - To roll numbers safely for a single medium (TM or EM)
+      function computeSingleMediumRollData(fromRaw, toRaw, absRaw, mediumLabel) {
+        var fStr = (fromRaw || '').trim();
+        var tStr = (toRaw || '').trim();
+        var aStr = (absRaw || '').trim();
+
+        var absSet = {};
+        var absList = [];
+        if (aStr) {
+          var parts = aStr.split(/[\s,;]+/);
+          for (var a = 0; a < parts.length; a++) {
+            var token = parts[a].trim();
+            if (token && !absSet[token]) {
+              absSet[token] = true;
+              absList.push(token);
+            }
+          }
+        }
+
+        var list = [];
+        var warning = '';
+
+        if (fStr && !tStr) {
+          list.push(fStr);
+        } else if (!fStr && tStr) {
+          list.push(tStr);
+        } else if (fStr && tStr) {
+          var mFrom = fStr.match(/^(.*?)(\d+)$/);
+          var mTo = tStr.match(/^(.*?)(\d+)$/);
+
+          if (mFrom && mTo && mFrom[1] === mTo[1]) {
+            var prefix = mFrom[1];
+            var startNum = parseInt(mFrom[2], 10);
+            var endNum = parseInt(mTo[2], 10);
+            var padLen = Math.max(mFrom[2].length, mTo[2].length);
+
+            if (endNum < startNum) {
+              warning = mediumLabel + ': "To" Roll Number must be >= "From".';
+            } else {
+              var count = endNum - startNum + 1;
+              if (count > MAX_ROLL_BATCH) {
+                warning = mediumLabel + ': Limited to ' + MAX_ROLL_BATCH + ' roll numbers per batch.';
+                count = MAX_ROLL_BATCH;
+              }
+              for (var i = 0; i < count; i++) {
+                var numStr = String(startNum + i);
+                while (numStr.length < padLen) numStr = '0' + numStr;
+                list.push(prefix + numStr);
+              }
+            }
+          } else {
+            warning = mediumLabel + ': From and To Roll Numbers should share the same prefix and end with digits.';
+            list.push(fStr);
+          }
+        }
+
+        var absentInRange = 0;
+        for (var j = 0; j < list.length; j++) {
+          if (absSet[list[j]]) absentInRange++;
+        }
+
+        var presentCount = Math.max(0, list.length - absentInRange);
+        var absentCount = list.length > 0 ? absentInRange : 0;
+
+        return {
+          list: list,
+          absSet: absSet,
+          absList: absList,
+          presentCount: presentCount,
+          absentCount: absentCount,
+          warning: warning,
+          active: list.length > 0
+        };
+      }
+
+      // Compute roll data for both TM and EM separately
+      function computeAllRollData() {
+        var tmData = computeSingleMediumRollData(
+          state.rolls.tm.from,
+          state.rolls.tm.to,
+          state.rolls.tm.absentees,
+          'TM'
+        );
+        var emData = computeSingleMediumRollData(
+          state.rolls.em.from,
+          state.rolls.em.to,
+          state.rolls.em.absentees,
+          'EM'
+        );
+
+        var activeMediums = [];
+        if (tmData.active) activeMediums.push('TM');
+        if (emData.active) activeMediums.push('EM');
+
+        var warnings = [];
+        if (tmData.warning) warnings.push(tmData.warning);
+        if (emData.warning) warnings.push(emData.warning);
+
+        return {
+          TM: tmData,
+          EM: emData,
+          activeMediums: activeMediums,
+          warnings: warnings
+        };
+      }
+
+      function getFilteredMediums(rollData) {
+        if (!rollData.activeMediums.length) return [];
+        if (state.previewMediumFilter === 'all') return rollData.activeMediums;
+        return rollData.activeMediums.indexOf(state.previewMediumFilter) !== -1
+          ? [state.previewMediumFilter]
+          : rollData.activeMediums;
+      }
+
+      // Return only subjects where Subject Name is entered (skip blank rows like 6th subject)
+      function getActiveSubjects() {
+        var active = [];
+        for (var i = 0; i < SUBJECT_SLOTS; i++) {
+          var s = state.subjects[i] || {};
+          if ((s.name || '').trim()) {
+            active.push({
+              index: i,
+              name: (s.name || '').trim(),
+              date: (s.date || '').trim(),
+              maxA: (s.maxA || '').trim(),
+              maxB: (s.maxB || '').trim(),
+              maxC: (s.maxC || '').trim(),
+              maxD: (s.maxD || '').trim(),
+              maxE: (s.maxE || '').trim(),
+              totalMax: (s.totalMax || '').trim()
+            });
+          }
+        }
+        return active;
+      }
+
+      function getFilteredSubjects(activeSubjects) {
+        if (!activeSubjects.length) return [];
+        if (state.previewSubjectFilter === 'all') return activeSubjects;
+        var targetIdx = parseInt(state.previewSubjectFilter, 10);
+        var filtered = [];
+        for (var i = 0; i < activeSubjects.length; i++) {
+          if (activeSubjects[i].index === targetIdx) {
+            filtered.push(activeSubjects[i]);
+          }
+        }
+        return filtered.length ? filtered : activeSubjects;
+      }
+
+      // -----------------------------------------------------------------
+      // LOCAL STORAGE PERSISTENCE
+      // -----------------------------------------------------------------
+      function scheduleSave() {
+        var pill = document.getElementById('saveStatus');
+        if (pill) pill.textContent = 'Saving...';
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(function () {
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+            if (pill) pill.textContent = 'Auto-saved';
+          } catch (err) {
+            if (pill) pill.textContent = 'Local save off';
+          }
+        }, 300);
+      }
+
+      function loadState() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          var parsed = JSON.parse(raw);
+          if (!parsed || typeof parsed !== 'object') return;
+
+          var def = createDefaultState();
+          state.activeForm = parsed.activeForm || def.activeForm;
+          state.previewMediumFilter = parsed.previewMediumFilter || 'all';
+          state.previewSubjectFilter = parsed.previewSubjectFilter || 'all';
+          state.markEntryMedium = parsed.markEntryMedium || 'TM';
+          state.markEntrySubjectIdx = typeof parsed.markEntrySubjectIdx === 'number' ? parsed.markEntrySubjectIdx : 0;
+
+          if (parsed.common) Object.assign(state.common, parsed.common);
+          if (Array.isArray(parsed.subjects)) {
+            for (var i = 0; i < SUBJECT_SLOTS; i++) {
+              if (parsed.subjects[i]) {
+                state.subjects[i] = {
+                  name: parsed.subjects[i].name || '',
+                  date: parsed.subjects[i].date || '',
+                  maxA: parsed.subjects[i].maxA || '',
+                  maxB: parsed.subjects[i].maxB || '',
+                  maxC: parsed.subjects[i].maxC || '',
+                  maxD: parsed.subjects[i].maxD || '',
+                  maxE: parsed.subjects[i].maxE || '',
+                  totalMax: parsed.subjects[i].totalMax || ''
+                };
+              }
+            }
+          }
+          if (parsed.rolls) {
+            if (parsed.rolls.tm) Object.assign(state.rolls.tm, parsed.rolls.tm);
+            if (parsed.rolls.em) Object.assign(state.rolls.em, parsed.rolls.em);
+          }
+          if (parsed.topsheet) Object.assign(state.topsheet, parsed.topsheet);
+          if (parsed.bundleslip) Object.assign(state.bundleslip, parsed.bundleslip);
+          if (parsed.marksBySubject && typeof parsed.marksBySubject === 'object') {
+            state.marksBySubject = parsed.marksBySubject;
+          }
+        } catch (err) {
+          // Ignore corrupted storage
+        }
+      }
+
+      // -----------------------------------------------------------------
+      // UI SYNC & SUMMARY UPDATES
+      // -----------------------------------------------------------------
+      function populateInputsFromState() {
+        document.getElementById('in-examTitle').value = state.common.examTitle || 'HALF YEARLY EXAMINATION';
+        document.getElementById('in-examMonth').value = state.common.examMonth || 'DECEMBER';
+        document.getElementById('in-examYear').value = state.common.examYear || '2026';
+        updateHeaderSubtitle();
+
+        document.getElementById('in-schoolCode').value = state.common.schoolCode || '';
+        document.getElementById('in-className').value = state.common.className || '';
+        document.getElementById('in-section').value = state.common.section || '';
+
+        for (var s = 0; s < SUBJECT_SLOTS; s++) {
+          var subj = state.subjects[s] || { name: '', date: '' };
+          var nameEl = document.getElementById('in-subj-name-' + s);
+          var dateEl = document.getElementById('in-subj-date-' + s);
+          if (nameEl) nameEl.value = subj.name || '';
+          if (dateEl) dateEl.value = toInputDateValue(subj.date || '');
+        }
+
+        document.getElementById('in-tmRollFrom').value = state.rolls.tm.from || '';
+        document.getElementById('in-tmRollTo').value = state.rolls.tm.to || '';
+        document.getElementById('in-tmAbsentees').value = state.rolls.tm.absentees || '';
+
+        document.getElementById('in-emRollFrom').value = state.rolls.em.from || '';
+        document.getElementById('in-emRollTo').value = state.rolls.em.to || '';
+        document.getElementById('in-emAbsentees').value = state.rolls.em.absentees || '';
+
+        document.getElementById('optOrderSubject').checked = state.topsheet.order !== 'roll';
+        document.getElementById('optOrderRoll').checked = state.topsheet.order === 'roll';
+        document.getElementById('in-tsSkipAbsentees').checked = !!state.topsheet.skipAbsentees;
+        renderSubjectPartMarksTable();
+
+        document.getElementById('in-bsBundleNo').value = state.bundleslip.bundleNo || '';
+        document.getElementById('in-bsScriptsOverride').value = state.bundleslip.scriptsOverride || '';
+        document.getElementById('in-bsAbsenteesOverride').value = state.bundleslip.absenteesOverride || '';
+        document.getElementById('in-bsDuplicate').checked = !!state.bundleslip.duplicate;
+        document.getElementById('slip2FieldsWrap').style.display = state.bundleslip.duplicate ? 'none' : 'block';
+        document.getElementById('in-bs2BundleNo').value = state.bundleslip.slip2BundleNo || '';
+        document.getElementById('in-bs2Scripts').value = state.bundleslip.slip2Scripts || '';
+        document.getElementById('in-bs2Absentees').value = state.bundleslip.slip2Absentees || '';
+        document.getElementById('in-bs2ClassSection').value = state.bundleslip.slip2ClassSection || '';
+        document.getElementById('in-bs2AbsentRegNos').value = state.bundleslip.slip2AbsentRegNos || '';
+
+        document.getElementById('previewOrderSelect').value = state.topsheet.order === 'roll' ? 'roll' : 'subject';
+      }
+
+      function updateRollSummaryUI() {
+        var rollData = computeAllRollData();
+        var active = getActiveSubjects();
+        var activeCount = active.length;
+        var activeMeds = rollData.activeMediums;
+
+        document.getElementById('sumSubjects').textContent = String(activeCount);
+        document.getElementById('sumMediums').textContent = activeMeds.length ? activeMeds.join(' & ') : 'None';
+        document.getElementById('sumTmRolls').textContent = rollData.TM.active
+          ? (rollData.TM.list.length + ' (' + rollData.TM.presentCount + 'P / ' + rollData.TM.absentCount + 'A)')
+          : '0';
+        document.getElementById('sumEmRolls').textContent = rollData.EM.active
+          ? (rollData.EM.list.length + ' (' + rollData.EM.presentCount + 'P / ' + rollData.EM.absentCount + 'A)')
+          : '0';
+
+        document.getElementById('tmStatusText').textContent = rollData.TM.active
+          ? (rollData.TM.list.length + ' Roll' + (rollData.TM.list.length === 1 ? '' : 's') + ' active')
+          : 'Not entered (skipped)';
+        document.getElementById('emStatusText').textContent = rollData.EM.active
+          ? (rollData.EM.list.length + ' Roll' + (rollData.EM.list.length === 1 ? '' : 's') + ' active')
+          : 'Not entered (skipped)';
+
+        var warnEl = document.getElementById('rollRangeWarning');
+        if (rollData.warnings.length) {
+          warnEl.textContent = rollData.warnings.join(' | ');
+          warnEl.classList.remove('hidden');
+        } else {
+          warnEl.textContent = '';
+          warnEl.classList.add('hidden');
+        }
+
+        // Update Medium Dropdowns (Mark Entry & Preview Filter)
+        var markMedSelect = document.getElementById('in-mlMediumSelect');
+        var previewMedSelect = document.getElementById('previewMediumFilter');
+
+        if (!activeMeds.length) {
+          markMedSelect.innerHTML = '<option value="">-- Enter TM or EM Roll Nos --</option>';
+          previewMedSelect.innerHTML = '<option value="all">No Medium Available (0)</option>';
+          state.previewMediumFilter = 'all';
+        } else {
+          var markMedOpts = '';
+          var prevMedOpts = '<option value="all">All Active Mediums (' + activeMeds.join(' & ') + ')</option>';
+          for (var m = 0; m < activeMeds.length; m++) {
+            var medCode = activeMeds[m];
+            var medLabel = medCode === 'TM' ? 'Tamil Medium (TM)' : 'English Medium (EM)';
+            markMedOpts += '<option value="' + medCode + '">' + medLabel + '</option>';
+            prevMedOpts += '<option value="' + medCode + '">' + medLabel + '</option>';
+          }
+          if (activeMeds.indexOf(state.markEntryMedium) === -1) {
+            state.markEntryMedium = activeMeds[0];
+          }
+          markMedSelect.innerHTML = markMedOpts;
+          markMedSelect.value = state.markEntryMedium;
+
+          previewMedSelect.innerHTML = prevMedOpts;
+          if (state.previewMediumFilter !== 'all' && activeMeds.indexOf(state.previewMediumFilter) === -1) {
+            state.previewMediumFilter = 'all';
+          }
+          previewMedSelect.value = state.previewMediumFilter;
+        }
+
+        // Update Subject Dropdowns (Mark Entry & Preview Filter)
+        var markSelect = document.getElementById('in-mlSubjectSelect');
+        var filterSelect = document.getElementById('previewSubjectFilter');
+
+        if (!active.length) {
+          markSelect.innerHTML = '<option value="">-- Enter Subject Name in Step 1 --</option>';
+          filterSelect.innerHTML = '<option value="all">No Subjects Entered (0)</option>';
+          state.previewSubjectFilter = 'all';
+        } else {
+          var markOptions = '';
+          var filterOptions = '<option value="all">All Entered Subjects (' + active.length + ')</option>';
+          var validMarkIdx = false;
+
+          for (var i = 0; i < active.length; i++) {
+            var s = active[i];
+            var formattedDate = formatExamDate(s.date);
+            var label = 'Subject ' + (s.index + 1) + ': ' + s.name + (formattedDate ? ' (' + formattedDate + ')' : '');
+            if (s.index === state.markEntrySubjectIdx) validMarkIdx = true;
+            markOptions += '<option value="' + s.index + '">' + escapeHtml(label) + '</option>';
+            filterOptions += '<option value="' + s.index + '">' + escapeHtml(label) + '</option>';
+          }
+
+          if (!validMarkIdx) {
+            state.markEntrySubjectIdx = active[0].index;
+          }
+          markSelect.innerHTML = markOptions;
+          markSelect.value = String(state.markEntrySubjectIdx);
+
+          filterSelect.innerHTML = filterOptions;
+          if (state.previewSubjectFilter !== 'all') {
+            var exists = false;
+            for (var f = 0; f < active.length; f++) {
+              if (String(active[f].index) === String(state.previewSubjectFilter)) exists = true;
+            }
+            if (!exists) state.previewSubjectFilter = 'all';
+          }
+          filterSelect.value = String(state.previewSubjectFilter);
+        }
+
+        renderMarksEntryTable(rollData);
+        updateSubjectPartMarksLabels();
+        updateLivePageBadge(rollData, active);
+      }
+
+      // Render 6-subject Part-wise Maximum Marks & Total Marks table in Step 3A
+      function renderSubjectPartMarksTable() {
+        var tbody = document.getElementById('subjectPartMarksTbody');
+        if (!tbody) return;
+        var html = '';
+        for (var i = 0; i < SUBJECT_SLOTS; i++) {
+          var s = state.subjects[i] || {};
+          var isEntered = !!(s.name || '').trim();
+          var labelHtml = isEntered
+            ? escapeHtml(s.name.trim())
+            : 'Subject ' + (i + 1) + ' <span style="font-size:11px;font-weight:600;color:#64748b;">(Not entered &ndash; skipped)</span>';
+          html +=
+            '<tr id="part-subj-row-' + i + '" style="' + (isEntered ? '' : 'opacity: 0.55;') + '">' +
+              '<td class="subject-num-cell">' + (i + 1) + '</td>' +
+              '<td id="part-subj-label-' + i + '" class="font-bold" style="font-size: 13px;">' + labelHtml + '</td>' +
+              '<td class="text-center"><input type="text" class="part-marks-input" data-pm-idx="' + i + '" data-pm-field="maxA" value="' + escapeHtml(s.maxA || '') + '" placeholder="A" /></td>' +
+              '<td class="text-center"><input type="text" class="part-marks-input" data-pm-idx="' + i + '" data-pm-field="maxB" value="' + escapeHtml(s.maxB || '') + '" placeholder="B" /></td>' +
+              '<td class="text-center"><input type="text" class="part-marks-input" data-pm-idx="' + i + '" data-pm-field="maxC" value="' + escapeHtml(s.maxC || '') + '" placeholder="C" /></td>' +
+              '<td class="text-center"><input type="text" class="part-marks-input" data-pm-idx="' + i + '" data-pm-field="maxD" value="' + escapeHtml(s.maxD || '') + '" placeholder="D" /></td>' +
+              '<td class="text-center"><input type="text" class="part-marks-input" data-pm-idx="' + i + '" data-pm-field="maxE" value="' + escapeHtml(s.maxE || '') + '" placeholder="E" /></td>' +
+              '<td class="text-center"><input type="text" class="part-marks-input total-input" id="in-pm-total-' + i + '" data-pm-idx="' + i + '" data-pm-field="totalMax" value="' + escapeHtml(s.totalMax || '') + '" placeholder="Total" /></td>' +
+            '</tr>';
+        }
+        tbody.innerHTML = html;
+      }
+
+      function updateSubjectPartMarksLabels() {
+        for (var i = 0; i < SUBJECT_SLOTS; i++) {
+          var s = state.subjects[i] || {};
+          var isEntered = !!(s.name || '').trim();
+          var el = document.getElementById('part-subj-label-' + i);
+          var row = document.getElementById('part-subj-row-' + i);
+          if (el) {
+            el.innerHTML = isEntered
+              ? escapeHtml(s.name.trim())
+              : 'Subject ' + (i + 1) + ' <span style="font-size:11px;font-weight:600;color:#64748b;">(Not entered &ndash; skipped)</span>';
+          }
+          if (row) {
+            row.style.opacity = isEntered ? '1' : '0.55';
+          }
+        }
+      }
+
+      function computeSubjectPartsTotal(subj) {
+        var vals = [subj.maxA, subj.maxB, subj.maxC, subj.maxD, subj.maxE];
+        var sum = 0;
+        var hasNum = false;
+        for (var m = 0; m < vals.length; m++) {
+          var n = parseFloat(vals[m]);
+          if (!isNaN(n)) {
+            sum += n;
+            hasNum = true;
+          }
+        }
+        return hasNum ? String(sum) : '';
+      }
+
+      function updateLivePageBadge(rollData, activeSubjects) {
+        var badge = document.getElementById('livePageCountBadge');
+        var filteredSubjs = getFilteredSubjects(activeSubjects);
+        var filteredMeds = getFilteredMediums(rollData);
+        var pages = 0;
+
+        if (!filteredMeds.length) {
+          badge.textContent = '0 A4 Pages (Enter TM or EM Roll Nos)';
+          return;
+        }
+
+        if (!filteredSubjs.length) {
+          badge.textContent = '0 A4 Pages (Enter Subject Name)';
+          return;
+        }
+
+        if (state.activeForm === 'topsheet') {
+          for (var m1 = 0; m1 < filteredMeds.length; m1++) {
+            var effRolls = getEffectiveTopSheetRolls(rollData[filteredMeds[m1]]);
+            pages += effRolls.length * filteredSubjs.length;
+          }
+          badge.textContent = pages + ' A4 Top Sheet' + (pages === 1 ? '' : 's') + ' (' + filteredMeds.join(' + ') + ')';
+        } else if (state.activeForm === 'bundleslip') {
+          pages = filteredSubjs.length * filteredMeds.length;
+          badge.textContent = pages + ' A4 Page' + (pages === 1 ? '' : 's') + ' (' + (pages * 2) + ' Bundle Slips)';
+        } else {
+          for (var m2 = 0; m2 < filteredMeds.length; m2++) {
+            var totalRolls = rollData[filteredMeds[m2]].list.length;
+            var pagesPerSubj = totalRolls <= 40 ? 1 : (1 + Math.ceil((totalRolls - 40) / 60));
+            pages += filteredSubjs.length * pagesPerSubj;
+          }
+          badge.textContent = pages + ' A4 Page' + (pages === 1 ? '' : 's') + ' (' + (filteredSubjs.length * filteredMeds.length) + ' Mark List' + ((filteredSubjs.length * filteredMeds.length) === 1 ? '' : 's') + ')';
+        }
+      }
+
+      function renderMarksEntryTable(rollData) {
+        var tbody = document.getElementById('marksEntryTbody');
+        if (!tbody) return;
+
+        if (!rollData.activeMediums.length) {
+          tbody.innerHTML = '<tr><td colspan="3" style="color: #64748b; text-align: center; padding: 16px;">Enter a Roll Number range for TM or EM in Step 2 to enter marks here.</td></tr>';
+          return;
+        }
+
+        var medCode = state.markEntryMedium;
+        var medData = rollData[medCode];
+        if (!medData || !medData.list.length) {
+          tbody.innerHTML = '<tr><td colspan="3" style="color: #64748b; text-align: center; padding: 16px;">No roll numbers entered for this medium.</td></tr>';
+          return;
+        }
+
+        var subjKey = medCode + '_' + String(state.markEntrySubjectIdx);
+        var subjMarks = state.marksBySubject[subjKey] || {};
+        var html = '';
+        var limit = medData.list.length;
+
+        for (var i = 0; i < limit; i++) {
+          var reg = medData.list[i];
+          var isAbs = !!medData.absSet[reg];
+          var val = subjMarks[reg] !== undefined ? subjMarks[reg] : (isAbs ? 'AB' : '');
+          html +=
+            '<tr>' +
+              '<td>' + (i + 1) + '</td>' +
+              '<td class="font-bold">' + escapeHtml(reg) + ' <span style="color:#64748b;font-size:11px;">(' + medCode + ')</span>' + (isAbs ? ' <span style="color:#dc2626;font-size:11px;">(Absent)</span>' : '') + '</td>' +
+              '<td><input type="text" class="marks-entry-input" data-reg="' + escapeHtml(reg) + '" value="' + escapeHtml(val) + '" placeholder="Marks / AB" /></td>' +
+            '</tr>';
+        }
+        tbody.innerHTML = html;
+      }
+
+      function getEffectiveTopSheetRolls(medData) {
+        if (!medData || !medData.list.length) return [];
+        var result = [];
+        for (var i = 0; i < medData.list.length; i++) {
+          var r = medData.list[i];
+          if (state.topsheet.skipAbsentees && medData.absSet[r]) continue;
+          result.push(r);
+        }
+        return result;
+      }
+
+      // -----------------------------------------------------------------
+      // PDF / A4 HTML BUILDERS
+      // -----------------------------------------------------------------
+
+      // --- A. TOP SHEET HTML (1 A4 PAGE PER ROLL x SUBJECT, TM & EM IN SINGLE SLOT, 1" LEFT BINDING INDENT) ---
+      function buildTopSheetHTML(rollData, subjectsList, mediumsList) {
+        var c = state.common;
+        var ts = state.topsheet;
+
+        // Build ordered items across all active mediums (TM first, then EM)
+        var items = [];
+        for (var m = 0; m < mediumsList.length; m++) {
+          var medCode = mediumsList[m];
+          var rolls = getEffectiveTopSheetRolls(rollData[medCode]);
+          if (!rolls.length) continue;
+
+          if (ts.order === 'roll') {
+            for (var r = 0; r < rolls.length; r++) {
+              for (var s = 0; s < subjectsList.length; s++) {
+                items.push({ med: medCode, regNo: rolls[r], subj: subjectsList[s] });
+              }
+            }
+          } else {
+            for (var s2 = 0; s2 < subjectsList.length; s2++) {
+              for (var r2 = 0; r2 < rolls.length; r2++) {
+                items.push({ med: medCode, regNo: rolls[r2], subj: subjectsList[s2] });
+              }
+            }
+          }
+        }
+
+        var pages = [];
+        for (var p = 0; p < items.length; p++) {
+          var item = items[p];
+          var medCodeItem = item.med;
+          var regNo = item.regNo;
+          var subj = item.subj;
+          var breakClass = p < items.length - 1 ? ' page-break-after' : '';
+          var totalMaxStr = subj.totalMax !== '' ? subj.totalMax : computeSubjectPartsTotal(subj);
+
+          var pageHtml =
+            '<div class="a4-sheet topsheet-page' + breakClass + '">' +
+              '<div class="binding-guide" aria-hidden="true">' +
+                '<span class="binding-guide-label">1" Binding / Stitching Margin</span>' +
+              '</div>' +
+              '<div class="topsheet-outer">' +
+                '<div class="topsheet-half topsheet-half-top">' +
+                  '<div class="topsheet-half-content">' +
+                    '<div class="doc-header" style="margin-bottom: 10px;">' +
+                      '<div class="doc-subtitle">SSLC / HSC +2 - COMMON EXAMINATION BOARD - DHARMAPURI DT</div>' +
+                      '<div class="doc-subtitle" style="font-size: 13px; margin-top: 3px;">' + escapeHtml(getExamTitleLine(false)) + '</div>' +
+                      '<div class="doc-title">TOP SHEET</div>' +
+                    '</div>' +
+
+                    '<table class="exam-table topsheet-table">' +
+                      '<colgroup><col style="width: 38%;" /><col style="width: 62%;" /></colgroup>' +
+                      '<tbody>' +
+                        '<tr><td class="label-cell">School Number</td><td class="font-bold">' + escapeHtml(c.schoolCode) + '</td></tr>' +
+                        '<tr><td class="label-cell">Class</td><td class="font-bold">' + escapeHtml(c.className) + '</td></tr>' +
+                        '<tr><td class="label-cell">Section</td><td class="font-bold">' + escapeHtml(c.section) + '</td></tr>' +
+                        '<tr><td class="label-cell">Register Number</td><td class="font-bold" style="font-size: 15px; letter-spacing: 1px;">' + escapeHtml(regNo) + '</td></tr>' +
+                        '<tr><td class="label-cell">Date of Examination</td><td>' + escapeHtml(formatExamDate(subj.date)) + '</td></tr>' +
+                        '<tr><td class="label-cell">Subject</td><td class="font-bold">' + escapeHtml(subj.name) + '</td></tr>' +
+                        '<tr>' +
+                          '<td class="label-cell">Medium</td>' +
+                          '<td>' +
+                            (medCodeItem === 'TM'
+                              ? '<span class="font-bold">TAMIL</span>'
+                              : '<span class="font-bold">ENGLISH</span>') +
+                          '</td>' +
+                        '</tr>' +
+                      '</tbody>' +
+                    '</table>' +
+                  '</div>' +
+
+                  '<div class="topsheet-sign-area">Signature of the Hall Invigilator</div>' +
+                '</div>' +
+
+                '<div class="topsheet-half topsheet-half-bottom">' +
+                  '<div class="topsheet-half-content">' +
+                    '<div class="eval-heading">After Examination - Evaluated Part</div>' +
+                    '<table class="exam-table topsheet-table">' +
+                      '<colgroup>' +
+                        '<col style="width: 28%;" />' +
+                        '<col style="width: 36%;" />' +
+                        '<col style="width: 36%;" />' +
+                      '</colgroup>' +
+                      '<thead>' +
+                        '<tr>' +
+                          '<th>Part</th>' +
+                          '<th>Obtained Mark</th>' +
+                          '<th>Maximum Mark</th>' +
+                        '</tr>' +
+                      '</thead>' +
+                      '<tbody>' +
+                        '<tr><td class="label-cell text-center">Part - A</td><td class="text-center"></td><td class="text-center">' + escapeHtml(subj.maxA) + '</td></tr>' +
+                        '<tr><td class="label-cell text-center">Part - B</td><td class="text-center"></td><td class="text-center">' + escapeHtml(subj.maxB) + '</td></tr>' +
+                        '<tr><td class="label-cell text-center">Part - C</td><td class="text-center"></td><td class="text-center">' + escapeHtml(subj.maxC) + '</td></tr>' +
+                        '<tr><td class="label-cell text-center">Part - D</td><td class="text-center"></td><td class="text-center">' + escapeHtml(subj.maxD) + '</td></tr>' +
+                        '<tr><td class="label-cell text-center">Part - E</td><td class="text-center"></td><td class="text-center">' + escapeHtml(subj.maxE) + '</td></tr>' +
+                        '<tr><td class="label-cell text-center">Total</td><td class="text-center font-bold"></td><td class="text-center font-bold">' + escapeHtml(totalMaxStr) + '</td></tr>' +
+                        '<tr><td class="label-cell text-center">Total Marks</td><td colspan="2"></td></tr>' +
+                      '</tbody>' +
+                    '</table>' +
+                  '</div>' +
+
+                  '<div class="topsheet-sign-area">Signature of the A.E.</div>' +
+                '</div>' +
+              '</div>' +
+            '</div>';
+
+          pages.push(pageHtml);
+        }
+
+        return { html: pages.join(''), pageCount: pages.length };
+      }
+
+      // --- B. BUNDLE SLIP HTML (2 SLIPS PER A4 PAGE, 1 PAGE PER SUBJECT) ---
+      function buildSingleSlipHTML(data) {
+        var medText = data.medium === 'TM' ? 'T/M' : (data.medium === 'EM' ? 'E/M' : '');
+        return (
+          '<div class="bundle-box">' +
+            '<div class="doc-header" style="margin-bottom: 12px;">' +
+              '<div class="doc-subtitle" style="font-size: 15px;">HSC/SSLC COMMON EXAMINATION BOARD - DHARMAPURI DT</div>' +
+              '<div class="doc-subtitle" style="font-size: 13.5px; margin-top: 3px;">' + escapeHtml(getExamTitleLine(false)) + '</div>' +
+              '<div class="doc-title" style="font-size: 17px; margin-top: 5px;">BUNDLE SLIP</div>' +
+            '</div>' +
+            '<table class="exam-table bundle-table">' +
+              '<colgroup>' +
+                '<col style="width: 21%;" />' +
+                '<col style="width: 24%;" />' +
+                '<col style="width: 22%;" />' +
+                '<col style="width: 19%;" />' +
+                '<col style="width: 14%;" />' +
+              '</colgroup>' +
+              '<tbody>' +
+                '<tr>' +
+                  '<td class="label-cell">School Number</td>' +
+                  '<td class="font-bold text-center">' + escapeHtml(data.schoolCode) + '</td>' +
+                  '<td class="label-cell">No of Bundle</td>' +
+                  '<td class="font-bold text-center">' + escapeHtml(data.bundleNo) + '</td>' +
+                  '<td class="font-bold text-center" style="font-size: 15px;">' + escapeHtml(medText) + '</td>' +
+                '</tr>' +
+                '<tr>' +
+                  '<td class="label-cell">Date of Exam</td>' +
+                  '<td class="text-center">' + escapeHtml(data.examDate) + '</td>' +
+                  '<td class="label-cell">No. of Script</td>' +
+                  '<td colspan="2" class="font-bold text-center">' + escapeHtml(data.scripts) + '</td>' +
+                '</tr>' +
+                '<tr>' +
+                  '<td class="label-cell">Subject</td>' +
+                  '<td class="font-bold text-center">' + escapeHtml(data.subject) + '</td>' +
+                  '<td class="label-cell">No. of Absentees</td>' +
+                  '<td colspan="2" class="font-bold text-center">' + escapeHtml(data.absentees) + '</td>' +
+                '</tr>' +
+                '<tr>' +
+                  '<td class="label-cell">Class / Section</td>' +
+                  '<td class="font-bold text-center">' + escapeHtml(data.classSection) + '</td>' +
+                  '<td class="label-cell">Absentees Reg. Number</td>' +
+                  '<td colspan="2" class="text-center" style="vertical-align: top;">' + escapeHtml(data.absentRegNos) + '</td>' +
+                '</tr>' +
+              '</tbody>' +
+            '</table>' +
+          '</div>'
+        );
+      }
+
+      function buildBundleSlipHTML(rollData, subjectsList, mediumsList) {
+        var c = state.common;
+        var bs = state.bundleslip;
+        var commonClassSec = [c.className, c.section].filter(Boolean).join(' / ');
+
+        var tasks = [];
+        for (var m = 0; m < mediumsList.length; m++) {
+          var medCode = mediumsList[m];
+          for (var i = 0; i < subjectsList.length; i++) {
+            tasks.push({ med: medCode, subj: subjectsList[i] });
+          }
+        }
+
+        var pages = [];
+        for (var t = 0; t < tasks.length; t++) {
+          var task = tasks[t];
+          var medData = rollData[task.med];
+          var subj = task.subj;
+          var breakClass = t < tasks.length - 1 ? ' page-break-after' : '';
+
+          var autoScripts = String(medData.presentCount);
+          var autoAbs = String(medData.absentCount);
+          var autoAbsNos = medData.absList.join(', ');
+
+          var slip1 = {
+            schoolCode: c.schoolCode,
+            medium: task.med,
+            examDate: formatExamDate(subj.date),
+            subject: subj.name,
+            classSection: commonClassSec,
+            bundleNo: bs.bundleNo,
+            scripts: bs.scriptsOverride.trim() !== '' ? bs.scriptsOverride : autoScripts,
+            absentees: bs.absenteesOverride.trim() !== '' ? bs.absenteesOverride : autoAbs,
+            absentRegNos: autoAbsNos
+          };
+
+          var slip2 = bs.duplicate ? slip1 : {
+            schoolCode: c.schoolCode,
+            medium: task.med,
+            examDate: formatExamDate(subj.date),
+            subject: subj.name,
+            classSection: bs.slip2ClassSection.trim() !== '' ? bs.slip2ClassSection : commonClassSec,
+            bundleNo: bs.slip2BundleNo,
+            scripts: bs.slip2Scripts,
+            absentees: bs.slip2Absentees,
+            absentRegNos: bs.slip2AbsentRegNos
+          };
+
+          pages.push(
+            '<div class="a4-sheet' + breakClass + '">' +
+              '<div class="bundle-page-inner">' +
+                buildSingleSlipHTML(slip1) +
+                '<div class="cut-line"><span>&#9986; Cut Here</span></div>' +
+                buildSingleSlipHTML(slip2) +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        return { html: pages.join(''), pageCount: pages.length };
+      }
+
+      // --- C. MARK LIST HTML (ONLY FOR ENTERED ROLL NUMBERS, TM & EM IN SINGLE SLOT) ---
+      function buildMarkListHTML(rollData, subjectsList, mediumsList) {
+        var c = state.common;
+        var pages = [];
+
+        var tasks = [];
+        for (var m = 0; m < mediumsList.length; m++) {
+          var medCode = mediumsList[m];
+          for (var i = 0; i < subjectsList.length; i++) {
+            tasks.push({ med: medCode, subj: subjectsList[i] });
+          }
+        }
+
+        for (var t = 0; t < tasks.length; t++) {
+          var task = tasks[t];
+          var medCodeTask = task.med;
+          var medData = rollData[medCodeTask];
+          var subj = task.subj;
+          var subjMarks = state.marksBySubject[medCodeTask + '_' + String(subj.index)] || {};
+          var isLastTask = t === tasks.length - 1;
+
+          // Build rows strictly for this medium's entered roll numbers
+          var scriptsCount = 0;
+          var absCount = 0;
+          var rowsData = [];
+          var totalRows = medData.list.length;
+
+          for (var sl = 1; sl <= totalRows; sl++) {
+            var reg = medData.list[sl - 1];
+            var isAbs = !!medData.absSet[reg];
+            var markVal = subjMarks[reg] !== undefined ? subjMarks[reg] : (isAbs ? 'AB' : '');
+            var mUpper = String(markVal).trim().toUpperCase();
+            if (mUpper === 'AB' || mUpper === 'ABS' || mUpper === 'A') {
+              absCount++;
+            } else {
+              scriptsCount++;
+            }
+            rowsData.push({ sl: sl, reg: reg, mark: markVal });
+          }
+
+          var scriptsDisplay = String(scriptsCount);
+          var absDisplay = String(absCount);
+
+          // Page 1: Up to 40 entered roll numbers (1-20 left, 21-40 right)
+          var p1Count = Math.min(40, rowsData.length);
+          var p1RowCount = Math.min(20, p1Count);
+          var hasMorePages = rowsData.length > 40;
+          var p1Rows = '';
+
+          for (var r1 = 0; r1 < p1RowCount; r1++) {
+            var left = rowsData[r1];
+            var right = (r1 + 20 < p1Count) ? rowsData[r1 + 20] : null;
+            p1Rows +=
+              '<tr>' +
+                '<td class="text-center font-bold">' + left.sl + '</td>' +
+                '<td class="text-center">' + escapeHtml(left.reg) + '</td>' +
+                '<td class="text-center font-bold">' + escapeHtml(left.mark) + '</td>' +
+                '<td class="text-center font-bold">' + (right ? right.sl : '') + '</td>' +
+                '<td class="text-center">' + (right ? escapeHtml(right.reg) : '') + '</td>' +
+                '<td class="text-center font-bold">' + (right ? escapeHtml(right.mark) : '') + '</td>' +
+              '</tr>';
+          }
+
+          var p1BreakClass = (hasMorePages || !isLastTask) ? ' page-break-after' : '';
+          pages.push(
+            '<div class="a4-sheet' + p1BreakClass + '">' +
+              '<div class="doc-header" style="margin-bottom: 10px;">' +
+                '<div class="doc-title" style="margin-top: 0; font-size: 16px;">MARK LIST</div>' +
+                '<div class="doc-subtitle" style="margin-top: 4px;">COMMON EXAMINATION BOARD DHARMAPURI DT</div>' +
+                '<div class="doc-subtitle" style="font-size: 12.5px; margin-top: 2px;">' + escapeHtml(getExamTitleLine(true)) + '</div>' +
+                '<div class="doc-subtitle" style="font-size: 12.5px; margin-top: 2px;">HSC / SSLC</div>' +
+              '</div>' +
+
+              '<table class="exam-table" style="margin-bottom: 10px;">' +
+                '<colgroup>' +
+                  '<col style="width: 24%;" /><col style="width: 26%;" />' +
+                  '<col style="width: 24%;" /><col style="width: 26%;" />' +
+                '</colgroup>' +
+                '<tbody>' +
+                  '<tr><td class="label-cell">School Code / No.</td><td class="font-bold">' + escapeHtml(c.schoolCode) + '</td><td class="label-cell">Class</td><td class="font-bold">' + escapeHtml(c.className) + '</td></tr>' +
+                  '<tr><td class="label-cell">Date of Examination</td><td>' + escapeHtml(formatExamDate(subj.date)) + '</td><td class="label-cell">Section</td><td>' + escapeHtml(c.section) + '</td></tr>' +
+                  '<tr><td class="label-cell">Subject</td><td class="font-bold">' + escapeHtml(subj.name) + '</td><td class="label-cell">Medium (TM / EM)</td><td class="font-bold">' + escapeHtml(medCodeTask) + '</td></tr>' +
+                  '<tr><td class="label-cell">No. of Absentees</td><td class="font-bold">' + escapeHtml(absDisplay) + '</td><td class="label-cell">Total No. of Scripts</td><td class="font-bold">' + escapeHtml(scriptsDisplay) + '</td></tr>' +
+                '</tbody>' +
+              '</table>' +
+
+              '<table class="exam-table marklist-table">' +
+                '<colgroup>' +
+                  '<col style="width: 9%;" /><col style="width: 25%;" /><col style="width: 16%;" />' +
+                  '<col style="width: 9%;" /><col style="width: 25%;" /><col style="width: 16%;" />' +
+                '</colgroup>' +
+                '<thead>' +
+                  '<tr><th>Sl. No.</th><th>Reg. No.</th><th>Marks</th><th>Sl. No.</th><th>Reg. No.</th><th>Marks</th></tr>' +
+                '</thead>' +
+                '<tbody>' + p1Rows + '</tbody>' +
+              '</table>' +
+              (!hasMorePages ? '<div class="marklist-ae-sign">Signature of AE</div>' : '') +
+            '</div>'
+          );
+
+          // Continuation Pages (only generated if more than 40 roll numbers are entered; 60 per page)
+          for (var offset = 40; offset < rowsData.length; offset += 60) {
+            var chunkLen = Math.min(60, rowsData.length - offset);
+            var rowCount = Math.min(30, chunkLen);
+            var isLastPageOfTask = (offset + 60 >= rowsData.length);
+            var pNextRows = '';
+
+            for (var r2 = 0; r2 < rowCount; r2++) {
+              var left2 = rowsData[offset + r2];
+              var right2 = (r2 + 30 < chunkLen) ? rowsData[offset + 30 + r2] : null;
+              pNextRows +=
+                '<tr>' +
+                  '<td class="text-center font-bold">' + left2.sl + '</td>' +
+                  '<td class="text-center">' + escapeHtml(left2.reg) + '</td>' +
+                  '<td class="text-center font-bold">' + escapeHtml(left2.mark) + '</td>' +
+                  '<td class="text-center font-bold">' + (right2 ? right2.sl : '') + '</td>' +
+                  '<td class="text-center">' + (right2 ? escapeHtml(right2.reg) : '') + '</td>' +
+                  '<td class="text-center font-bold">' + (right2 ? escapeHtml(right2.mark) : '') + '</td>' +
+                '</tr>';
+            }
+
+            var nextBreakClass = (isLastPageOfTask && isLastTask) ? '' : ' page-break-after';
+            pages.push(
+              '<div class="a4-sheet' + nextBreakClass + '">' +
+                '<table class="exam-table marklist-p2-table">' +
+                  '<colgroup>' +
+                    '<col style="width: 9%;" /><col style="width: 25%;" /><col style="width: 16%;" />' +
+                    '<col style="width: 9%;" /><col style="width: 25%;" /><col style="width: 16%;" />' +
+                  '</colgroup>' +
+                  '<thead>' +
+                    '<tr><th>Sl. No.</th><th>Reg. No.</th><th>Marks</th><th>Sl. No.</th><th>Reg. No.</th><th>Marks</th></tr>' +
+                  '</thead>' +
+                  '<tbody>' + pNextRows + '</tbody>' +
+                '</table>' +
+                (isLastPageOfTask ? '<div class="marklist-ae-sign">Signature of AE</div>' : '') +
+              '</div>'
+            );
+          }
+        }
+
+        return { html: pages.join(''), pageCount: pages.length };
+      }
+
+      // -----------------------------------------------------------------
+      // RENDER PREVIEW STAGE
+      // -----------------------------------------------------------------
+      function renderPreview() {
+        var rollData = computeAllRollData();
+        var active = getActiveSubjects();
+        var filteredSubjs = getFilteredSubjects(active);
+        var filteredMeds = getFilteredMediums(rollData);
+        var stage = document.getElementById('previewStage');
+        var orderWrap = document.getElementById('previewOrderWrap');
+        var metaText = document.getElementById('previewMetaText');
+
+        orderWrap.style.display = state.activeForm === 'topsheet' ? 'inline-block' : 'none';
+
+        if (!filteredMeds.length) {
+          stage.innerHTML =
+            '<div class="card" style="max-width: 520px; width: 100%; text-align: center; padding: 28px 20px;">' +
+              '<h3 style="margin: 0 0 8px 0; font-size: 16px;">No Medium Roll Numbers Entered</h3>' +
+              '<p style="margin: 0; font-size: 14px; color: #475569;">Please enter <strong>From &ndash; To Roll Numbers</strong> for <strong>Tamil Medium (TM)</strong> and/or <strong>English Medium (EM)</strong> in Step 2. No forms are generated when neither medium is available.</p>' +
+            '</div>';
+          metaText.textContent = '0 A4 Pages';
+          updateLivePageBadge(rollData, active);
+          return;
+        }
+
+        if (!filteredSubjs.length) {
+          stage.innerHTML =
+            '<div class="card" style="max-width: 520px; width: 100%; text-align: center; padding: 28px 20px;">' +
+              '<h3 style="margin: 0 0 8px 0; font-size: 16px;">No Forms to Generate</h3>' +
+              '<p style="margin: 0; font-size: 14px; color: #475569;">Please enter at least one <strong>Subject Name</strong> in Step 1. Any unentered subject (such as Subject 6) is automatically skipped.</p>' +
+            '</div>';
+          metaText.textContent = '0 A4 Pages';
+          updateLivePageBadge(rollData, active);
+          return;
+        }
+
+        var res;
+        if (state.activeForm === 'topsheet') {
+          res = buildTopSheetHTML(rollData, filteredSubjs, filteredMeds);
+        } else if (state.activeForm === 'bundleslip') {
+          res = buildBundleSlipHTML(rollData, filteredSubjs, filteredMeds);
+        } else {
+          res = buildMarkListHTML(rollData, filteredSubjs, filteredMeds);
+        }
+
+        if (!res.pageCount) {
+          stage.innerHTML =
+            '<div class="card" style="max-width: 520px; width: 100%; text-align: center; padding: 28px 20px;">' +
+              '<h3 style="margin: 0 0 8px 0; font-size: 16px;">No Pages to Generate</h3>' +
+              '<p style="margin: 0; font-size: 14px; color: #475569;">All entered roll numbers are marked absent with "Skip Absentee Roll Numbers" enabled.</p>' +
+            '</div>';
+          metaText.textContent = '0 A4 Pages';
+          updateLivePageBadge(rollData, active);
+          return;
+        }
+
+        stage.innerHTML = res.html;
+        metaText.textContent = res.pageCount + ' A4 Page' + (res.pageCount === 1 ? '' : 's') + ' (' + filteredMeds.join(' + ') + ') ready to print';
+        updateLivePageBadge(rollData, active);
+      }
+
+      // -----------------------------------------------------------------
+      // VIEW & FORM SWITCHING
+      // -----------------------------------------------------------------
+      function setActiveForm(formName) {
+        state.activeForm = formName;
+
+        var tabs = document.querySelectorAll('.tab-btn');
+        for (var i = 0; i < tabs.length; i++) {
+          tabs[i].classList.toggle('active', tabs[i].getAttribute('data-form') === formName);
+        }
+
+        document.getElementById('opts-topsheet').classList.toggle('hidden', formName !== 'topsheet');
+        document.getElementById('opts-bundleslip').classList.toggle('hidden', formName !== 'bundleslip');
+        document.getElementById('opts-marklist').classList.toggle('hidden', formName !== 'marklist');
+
+        var titleEl = document.getElementById('step3Title');
+        var subEl = document.getElementById('step3Sub');
+        if (formName === 'topsheet') {
+          titleEl.textContent = 'Top Sheet Options';
+          subEl.textContent = 'Includes 1-inch left margin for binding/stitching';
+        } else if (formName === 'bundleslip') {
+          titleEl.textContent = 'Bundle Slip Options';
+          subEl.textContent = '2 Bundle Slips per A4 page for each active subject';
+        } else {
+          titleEl.textContent = 'Mark List Options & Marks Entry';
+          subEl.textContent = 'Generates rows & A4 pages only for entered roll numbers';
+        }
+
+        updateRollSummaryUI();
+        if (state.activeView === 'preview') {
+          renderPreview();
+        }
+        scheduleSave();
+      }
+
+      function setActiveView(viewName) {
+        state.activeView = viewName;
+        var isPreview = viewName === 'preview';
+
+        document.getElementById('entryView').classList.toggle('hidden', isPreview);
+        document.getElementById('previewView').classList.toggle('hidden', !isPreview);
+        document.getElementById('btnViewEntry').classList.toggle('active', !isPreview);
+        document.getElementById('btnViewPreview').classList.toggle('active', isPreview);
+
+        if (isPreview) {
+          renderPreview();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      function triggerPrint() {
+        var rollData = computeAllRollData();
+        if (!rollData.activeMediums.length) {
+          showToast('Enter Roll Numbers for TM or EM in Step 2 to generate forms');
+          return;
+        }
+        if (!getActiveSubjects().length) {
+          showToast('Enter at least one Subject Name in Step 1 to generate forms');
+          return;
+        }
+        renderPreview();
+        window.print();
+      }
+
+      // -----------------------------------------------------------------
+      // EVENT LISTENERS
+      // -----------------------------------------------------------------
+      function bindText(id, setter, onChangeExtra) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.addEventListener('input', function () {
+          setter(el.value);
+          if (onChangeExtra) onChangeExtra();
+          scheduleSave();
+        });
+      }
+
+      function initEvents() {
+        // View Switch Buttons
+        document.getElementById('btnViewEntry').addEventListener('click', function () { setActiveView('entry'); });
+        document.getElementById('btnViewPreview').addEventListener('click', function () { setActiveView('preview'); });
+        document.getElementById('btnGoPreview').addEventListener('click', function () { setActiveView('preview'); });
+        document.getElementById('btnBackToEntry').addEventListener('click', function () { setActiveView('entry'); });
+
+        // Print Buttons
+        document.getElementById('btnPrintTop').addEventListener('click', triggerPrint);
+        document.getElementById('btnPrintBottom').addEventListener('click', triggerPrint);
+        document.getElementById('btnPrintPreview').addEventListener('click', triggerPrint);
+
+        // Form Tabs
+        var tabs = document.querySelectorAll('.tab-btn');
+        for (var i = 0; i < tabs.length; i++) {
+          tabs[i].addEventListener('click', function () {
+            setActiveForm(this.getAttribute('data-form'));
+          });
+        }
+
+        // Common Fields
+        document.getElementById('in-examTitle').addEventListener('change', function () {
+          state.common.examTitle = this.value;
+          updateHeaderSubtitle();
+          scheduleSave();
+        });
+        document.getElementById('in-examMonth').addEventListener('change', function () {
+          state.common.examMonth = this.value;
+          updateHeaderSubtitle();
+          scheduleSave();
+        });
+        bindText('in-examYear', function (v) {
+          state.common.examYear = v;
+          updateHeaderSubtitle();
+        });
+        bindText('in-schoolCode', function (v) { state.common.schoolCode = v; });
+        bindText('in-className', function (v) { state.common.className = v; });
+        bindText('in-section', function (v) { state.common.section = v; });
+
+        // 6 Subjects & Calendar Date Pickers
+        function handleSubjectTableUpdate(e) {
+          var target = e.target;
+          if (!target || !target.hasAttribute('data-subj-idx')) return;
+          var idx = parseInt(target.getAttribute('data-subj-idx'), 10);
+          var field = target.getAttribute('data-subj-field');
+          if (!isNaN(idx) && state.subjects[idx] && (field === 'name' || field === 'date')) {
+            state.subjects[idx][field] = target.value;
+            updateRollSummaryUI();
+            scheduleSave();
+          }
+        }
+        var subjTbody = document.getElementById('subjectsTableBody');
+        subjTbody.addEventListener('input', handleSubjectTableUpdate);
+        subjTbody.addEventListener('change', handleSubjectTableUpdate);
+
+        // Roll Number Range & Absentees (TM & EM Separately)
+        bindText('in-tmRollFrom', function (v) { state.rolls.tm.from = v; }, updateRollSummaryUI);
+        bindText('in-tmRollTo', function (v) { state.rolls.tm.to = v; }, updateRollSummaryUI);
+        bindText('in-tmAbsentees', function (v) { state.rolls.tm.absentees = v; }, updateRollSummaryUI);
+
+        bindText('in-emRollFrom', function (v) { state.rolls.em.from = v; }, updateRollSummaryUI);
+        bindText('in-emRollTo', function (v) { state.rolls.em.to = v; }, updateRollSummaryUI);
+        bindText('in-emAbsentees', function (v) { state.rolls.em.absentees = v; }, updateRollSummaryUI);
+
+        // Top Sheet Options
+        function handleOrderChange(val) {
+          state.topsheet.order = val;
+          document.getElementById('optOrderSubject').checked = val !== 'roll';
+          document.getElementById('optOrderRoll').checked = val === 'roll';
+          document.getElementById('previewOrderSelect').value = val;
+          if (state.activeView === 'preview') renderPreview();
+          scheduleSave();
+        }
+        document.getElementById('optOrderSubject').addEventListener('change', function () { if (this.checked) handleOrderChange('subject'); });
+        document.getElementById('optOrderRoll').addEventListener('change', function () { if (this.checked) handleOrderChange('roll'); });
+        document.getElementById('previewOrderSelect').addEventListener('change', function () { handleOrderChange(this.value); });
+
+        document.getElementById('in-tsSkipAbsentees').addEventListener('change', function () {
+          state.topsheet.skipAbsentees = this.checked;
+          updateRollSummaryUI();
+          scheduleSave();
+        });
+
+        // Per-Subject Part-wise Maximum Marks & Total Marks
+        document.getElementById('subjectPartMarksTbody').addEventListener('input', function (e) {
+          var target = e.target;
+          if (!target || !target.hasAttribute('data-pm-idx')) return;
+          var idx = parseInt(target.getAttribute('data-pm-idx'), 10);
+          var field = target.getAttribute('data-pm-field');
+          if (isNaN(idx) || !state.subjects[idx]) return;
+
+          state.subjects[idx][field] = target.value;
+
+          // Auto-calculate Total when Part A-E changes (user can still edit Total directly)
+          if (field !== 'totalMax') {
+            var autoTotal = computeSubjectPartsTotal(state.subjects[idx]);
+            state.subjects[idx].totalMax = autoTotal;
+            var totalInput = document.getElementById('in-pm-total-' + idx);
+            if (totalInput) totalInput.value = autoTotal;
+          }
+          scheduleSave();
+        });
+
+        document.getElementById('btnCopyRow1Marks').addEventListener('click', function () {
+          var src = state.subjects[0] || {};
+          var copiedCount = 0;
+          for (var i = 1; i < SUBJECT_SLOTS; i++) {
+            if (!(state.subjects[i].name || '').trim()) continue;
+            state.subjects[i].maxA = src.maxA || '';
+            state.subjects[i].maxB = src.maxB || '';
+            state.subjects[i].maxC = src.maxC || '';
+            state.subjects[i].maxD = src.maxD || '';
+            state.subjects[i].maxE = src.maxE || '';
+            state.subjects[i].totalMax = src.totalMax || '';
+            copiedCount++;
+          }
+          renderSubjectPartMarksTable();
+          scheduleSave();
+          showToast(copiedCount ? 'Copied Subject 1 marks to entered subjects' : 'Enter other Subject Names first to copy marks');
+        });
+
+        // Bundle Slip Options
+        bindText('in-bsBundleNo', function (v) { state.bundleslip.bundleNo = v; });
+        bindText('in-bsScriptsOverride', function (v) { state.bundleslip.scriptsOverride = v; });
+        bindText('in-bsAbsenteesOverride', function (v) { state.bundleslip.absenteesOverride = v; });
+        document.getElementById('in-bsDuplicate').addEventListener('change', function () {
+          state.bundleslip.duplicate = this.checked;
+          document.getElementById('slip2FieldsWrap').style.display = this.checked ? 'none' : 'block';
+          scheduleSave();
+        });
+        bindText('in-bs2BundleNo', function (v) { state.bundleslip.slip2BundleNo = v; });
+        bindText('in-bs2Scripts', function (v) { state.bundleslip.slip2Scripts = v; });
+        bindText('in-bs2Absentees', function (v) { state.bundleslip.slip2Absentees = v; });
+        bindText('in-bs2ClassSection', function (v) { state.bundleslip.slip2ClassSection = v; });
+        bindText('in-bs2AbsentRegNos', function (v) { state.bundleslip.slip2AbsentRegNos = v; });
+
+        // Mark List Medium & Subject Selectors + Delegated Marks Input
+        document.getElementById('in-mlMediumSelect').addEventListener('change', function () {
+          state.markEntryMedium = this.value || 'TM';
+          renderMarksEntryTable(computeAllRollData());
+          scheduleSave();
+        });
+
+        document.getElementById('in-mlSubjectSelect').addEventListener('change', function () {
+          state.markEntrySubjectIdx = parseInt(this.value, 10) || 0;
+          renderMarksEntryTable(computeAllRollData());
+          scheduleSave();
+        });
+
+        document.getElementById('marksEntryTbody').addEventListener('input', function (e) {
+          var target = e.target;
+          if (!target || !target.hasAttribute('data-reg')) return;
+          var reg = target.getAttribute('data-reg');
+          var subjKey = state.markEntryMedium + '_' + String(state.markEntrySubjectIdx);
+          if (!state.marksBySubject[subjKey]) state.marksBySubject[subjKey] = {};
+          state.marksBySubject[subjKey][reg] = target.value;
+          scheduleSave();
+        });
+
+        // Preview Medium & Subject Filters
+        document.getElementById('previewMediumFilter').addEventListener('change', function () {
+          state.previewMediumFilter = this.value;
+          renderPreview();
+          scheduleSave();
+        });
+
+        document.getElementById('previewSubjectFilter').addEventListener('change', function () {
+          state.previewSubjectFilter = this.value;
+          renderPreview();
+          scheduleSave();
+        });
+
+        // Reset Modal
+        var resetModal = document.getElementById('resetModal');
+        document.getElementById('btnResetModal').addEventListener('click', function () {
+          resetModal.classList.add('open');
+        });
+        document.getElementById('btnCancelReset').addEventListener('click', function () {
+          resetModal.classList.remove('open');
+        });
+        resetModal.addEventListener('click', function (e) {
+          if (e.target === resetModal) resetModal.classList.remove('open');
+        });
+        document.getElementById('btnConfirmReset').addEventListener('click', function () {
+          state = createDefaultState();
+          try { localStorage.removeItem(STORAGE_KEY); } catch (err) {}
+          populateInputsFromState();
+          setActiveForm('topsheet');
+          setActiveView('entry');
+          resetModal.classList.remove('open');
+          showToast('All form details cleared');
+        });
+
+        // How to Use Modal
+        var helpModal = document.getElementById('helpModal');
+        function closeHelpModal() {
+          helpModal.classList.remove('open');
+        }
+        document.getElementById('btnHelpModal').addEventListener('click', function () {
+          helpModal.classList.add('open');
+        });
+        document.getElementById('btnCloseHelp').addEventListener('click', closeHelpModal);
+        document.getElementById('btnCloseHelpFooter').addEventListener('click', closeHelpModal);
+        helpModal.addEventListener('click', function (e) {
+          if (e.target === helpModal) closeHelpModal();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            helpModal.classList.remove('open');
+            resetModal.classList.remove('open');
+          }
+        });
+      }
+
+      // -----------------------------------------------------------------
+      // BOOTSTRAP
+      // -----------------------------------------------------------------
+      loadState();
+      populateInputsFromState();
+      initEvents();
+      setActiveForm(state.activeForm || 'topsheet');
+      setActiveView('entry');
+    })();
+  </script>
+</body>
+</html>
